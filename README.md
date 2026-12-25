@@ -4,6 +4,7 @@
 ## Database
 |  |
 | ------- |
+| [1484-group-sold-products-by-the-date](https://github.com/SaiThiagarajan/LeetCode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
 | [1667-fix-names-in-a-table](https://github.com/SaiThiagarajan/LeetCode-Solutions/tree/master/1667-fix-names-in-a-table) |
 ## Two Pointers
 |  |
